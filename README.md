@@ -4,20 +4,21 @@
 
 Kumpulan sertifikat yang saya peroleh dari **YugabyteDB University** seputar basis data SQL terdistribusi.
 
-![Certificates](https://img.shields.io/badge/Sertifikat-3-brightgreen?style=for-the-badge)
+![Certificates](https://img.shields.io/badge/Sertifikat%20%26%20Badge-4-brightgreen?style=for-the-badge)
 ![YugabyteDB](https://img.shields.io/badge/YugabyteDB-Distributed%20SQL-orange?style=for-the-badge)
 
 </div>
 
 ---
 
-##  Daftar Sertifikat
+## 📚 Daftar Sertifikat
 
 | No | Nama Kursus | Topik |
 |:--:|-------------|-------|
 | 1 | [Introduction to YugabyteDB](#1-introduction-to-yugabytedb) | Dasar-dasar YugabyteDB |
 | 2 | [Introduction to Distributed SQL](#2-introduction-to-distributed-sql) | Konsep Distributed SQL |
 | 3 | [YugabyteDB Managed Basics](#3-yugabytedb-managed-basics) | Layanan YugabyteDB Managed |
+| 4 | [Basics of Distributed SQL – Practitioner Exam](#4-basics-of-distributed-sql--practitioner-exam) | Badge ujian Practitioner |
 
 ---
 
@@ -47,7 +48,15 @@ Kumpulan sertifikat yang saya peroleh dari **YugabyteDB University** seputar bas
 
 ---
 
-##  Tampilan Ringkas
+### 4. Basics of Distributed SQL – Practitioner Exam
+
+<div align="center">
+  <img width="300" alt="Badge Basics of Distributed SQL Practitioner Exam" src="images/practitioner-basics-of-distributed-sql.png" />
+</div>
+
+---
+
+## 🖼️ Tampilan Ringkas
 
 <div align="center">
 <table>
@@ -63,6 +72,10 @@ Kumpulan sertifikat yang saya peroleh dari **YugabyteDB University** seputar bas
     <td align="center">
       <img width="250" alt="YugabyteDB Managed Basics" src="https://github.com/user-attachments/assets/2939f8ab-b4b2-4d79-8adc-511b5a30c6c5" /><br />
       <sub><b>YugabyteDB Managed Basics</b></sub>
+    </td>
+    <td align="center">
+      <img width="250" alt="Basics of Distributed SQL Practitioner Exam" src="images/practitioner-basics-of-distributed-sql.png" /><br />
+      <sub><b>Practitioner Exam</b></sub>
     </td>
   </tr>
 </table>
