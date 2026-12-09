@@ -27,7 +27,7 @@ Kumpulan sertifikat yang saya peroleh dari **YugabyteDB University** seputar bas
 ### 1. Introduction to YugabyteDB
 
 <div align="center">
-  <img width="400" alt="Sertifikat Introduction to YugabyteDB" src="https://github.com/user-attachments/assets/18bc64ae-545c-4f8a-a0bc-ffb552de4d6e" />
+  <img src="image/cbe0ec6bdcabb0f0fef6493922285b90.png" alt="Sertifikat Introduction to YugabyteDB" width="300" />
 </div>
 
 ---
@@ -35,7 +35,7 @@ Kumpulan sertifikat yang saya peroleh dari **YugabyteDB University** seputar bas
 ### 2. Introduction to Distributed SQL
 
 <div align="center">
-  <img width="400" alt="Sertifikat Introduction to Distributed SQL" src="https://github.com/user-attachments/assets/4870945b-0d95-447b-9ca5-19e80dda81db" />
+  <img src="image/70dc0f8fb0861539a40d06396976e61e.png" alt="Sertifikat Introduction to Distributed SQL" width="300" />
 </div>
 
 ---
@@ -43,7 +43,7 @@ Kumpulan sertifikat yang saya peroleh dari **YugabyteDB University** seputar bas
 ### 3. YugabyteDB Managed Basics
 
 <div align="center">
-  <img width="400" alt="Sertifikat YugabyteDB Managed Basics" src="https://github.com/user-attachments/assets/2939f8ab-b4b2-4d79-8adc-511b5a30c6c5" />
+  <img src="image/fd308ddb22dcc05b4f6210ab54a648e4.png" alt="Sertifikat YugabyteDB Managed Basics" width="300" />
 </div>
 
 ---
@@ -51,8 +51,9 @@ Kumpulan sertifikat yang saya peroleh dari **YugabyteDB University** seputar bas
 ### 4. Basics of Distributed SQL – Practitioner Exam
 
 <div align="center">
-<img width="400" height="400" alt="f2b2fb67a41f2227103649a55bcce70b" src="https://github.com/user-attachments/assets/d3244bec-3aeb-4e6a-a9c3-3eba341715a0" />
-</div>  
+  <img src="image/f2b2fb67a41f2227103649a55bcce70b.png" alt="Sertifikat Basics of Distributed SQL – Practitioner Exam" width="300" />
+</div>
+
 ---
 
 ## Tampilan Ringkas
@@ -61,19 +62,19 @@ Kumpulan sertifikat yang saya peroleh dari **YugabyteDB University** seputar bas
 <table>
   <tr>
     <td align="center">
-      <img width="250" alt="Introduction to YugabyteDB" src="https://github.com/user-attachments/assets/18bc64ae-545c-4f8a-a0bc-ffb552de4d6e" /><br />
+      <img src="image/cbe0ec6bdcabb0f0fef6493922285b90.png" alt="Introduction to YugabyteDB" width="200" /><br />
       <sub><b>Introduction to YugabyteDB</b></sub>
     </td>
     <td align="center">
-      <img width="250" alt="Introduction to Distributed SQL" src="https://github.com/user-attachments/assets/4870945b-0d95-447b-9ca5-19e80dda81db" /><br />
+      <img src="image/70dc0f8fb0861539a40d06396976e61e.png" alt="Introduction to Distributed SQL" width="200" /><br />
       <sub><b>Introduction to Distributed SQL</b></sub>
     </td>
     <td align="center">
-      <img width="250" alt="YugabyteDB Managed Basics" src="https://github.com/user-attachments/assets/2939f8ab-b4b2-4d79-8adc-511b5a30c6c5" /><br />
+      <img src="image/fd308ddb22dcc05b4f6210ab54a648e4.png" alt="YugabyteDB Managed Basics" width="200" /><br />
       <sub><b>YugabyteDB Managed Basics</b></sub>
     </td>
     <td align="center">
-      <img width="250" alt="Basics of Distributed SQL Practitioner Exam" src="https://github.com/user-attachments/assets/d3244bec-3aeb-4e6a-a9c3-3eba341715a0" /><br />
+      <img src="image/f2b2fb67a41f2227103649a55bcce70b.png" alt="Basics of Distributed SQL – Practitioner Exam" width="200" /><br />
       <sub><b>Practitioner Exam</b></sub>
     </td>
   </tr>
